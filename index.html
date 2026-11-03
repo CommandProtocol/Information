@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07080a">
+  <title>Campaign Codex // Tactical Database</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/lore.css">
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <p class="eyebrow">GM TOOLKIT // INTELLIGENCE DATABASE</p>
+      <h1>Campaign Codex</h1>
+    </div>
+    <div class="codex-header-meta">
+      <span class="system-status"><i></i> LOCAL ARCHIVE ONLINE</span>
+      <span class="codex-version">DATABASE // 001</span>
+    </div>
+  </header>
+
+  <nav class="navbar" aria-label="Main navigation">
+    <button class="nav-link active" type="button" data-section="all">All Records</button>
+    <button class="nav-link" type="button" data-section="core-rules">Core Rules</button>
+    <button class="nav-link" type="button" data-section="cybernetics">Cybernetics</button>
+    <button class="nav-link" type="button" data-section="organizations">Organizations</button>
+    <button class="nav-link" type="button" data-section="history">Historical Records</button>
+  </nav>
+
+  <main class="codex-shell">
+    <aside class="codex-sidebar">
+      <div class="sidebar-topline">
+        <div>
+          <p class="eyebrow">ARCHIVE INDEX</p>
+          <h2>Database</h2>
+        </div>
+        <span id="article-count" class="record-count">-- RECORDS</span>
+      </div>
+      <label class="codex-search">
+        <span class="sr-only">Search records</span>
+        <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="4.5"/><path d="m10.2 10.2 4 4"/></svg>
+        <input id="search-input" type="search" placeholder="Search database..." autocomplete="off">
+        <kbd>/</kbd>
+      </label>
+      <div id="category-tree" class="category-tree" aria-label="Lore records">
+        <p class="dbx-state"><span class="dbx-spinner"></span>Loading archive...</p>
+      </div>
+      <div class="sidebar-footer">
+        <span>ACCESS LEVEL: GM</span>
+        <span>LOCAL // READ ONLY</span>
+      </div>
+    </aside>
+
+    <section class="codex-main">
+      <div class="codex-toolbar">
+        <div class="breadcrumb" id="breadcrumb"><span>DATABASE</span><b>/</b><span>ALL RECORDS</span></div>
+        <div class="toolbar-actions">
+          <button class="btn btn-small btn-neutral" id="back-to-index" type="button">← INDEX</button>
+          <button class="btn btn-small btn-neutral" id="copy-link" type="button">COPY LINK</button>
+        </div>
+      </div>
+      <div id="article-view" class="article-view">
+        <div class="codex-welcome">
+          <div class="welcome-mark">C</div>
+          <p class="eyebrow">TACTICAL INTELLIGENCE // KNOWLEDGE ARCHIVE</p>
+          <h2>SELECT DATABASE RECORD</h2>
+          <p>Chọn một hồ sơ từ Archive Index để truy cập dữ liệu chiến dịch.</p>
+          <div class="welcome-stats">
+            <div><strong id="welcome-count">--</strong><span>AVAILABLE RECORDS</span></div>
+            <div><strong>LOCAL</strong><span>STORAGE MODE</span></div>
+            <div><strong>MD</strong><span>CONTENT FORMAT</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="article-navigation hidden" id="article-navigation">
+        <button class="btn btn-small btn-neutral" id="previous-article" type="button">← PREVIOUS</button>
+        <span id="article-position">RECORD 00 / 00</span>
+        <button class="btn btn-small btn-neutral" id="next-article" type="button">NEXT →</button>
+      </div>
+    </section>
+
+    <aside class="codex-toc-panel">
+      <p class="eyebrow">DOCUMENT STRUCTURE</p>
+      <h2>Contents</h2>
+      <nav id="table-of-contents" class="toc-list">
+        <p class="toc-empty">Mục lục sẽ xuất hiện khi mở hồ sơ.</p>
+      </nav>
+      <div class="toc-classification">
+        <span class="classification-mark">!</span>
+        <div><strong>ARCHIVE NOTICE</strong><p>Thông tin trong database thuộc phạm vi lore của campaign.</p></div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="codex-footer">
+    <span>GM TOOLKIT // CAMPAIGN CODEX</span>
+    <span>UNAUTHORIZED DISTRIBUTION PROHIBITED</span>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

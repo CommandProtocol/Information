@@ -1,0 +1,165 @@
+{
+  "categories": [
+    {
+      "id": "core-rules",
+      "name": "Core Rules",
+      "description": "Campaign rules, combat actions, class features and special conditions",
+      "subcategories": [
+        {
+          "id": "zandatsu",
+          "name": "ZANDATSU",
+          "description": "Execution technique and tier progression",
+          "articles": [
+            {
+              "id": "zandatsu",
+              "title": "ZANDATSU",
+              "file": "content/core-rules/zandatsu.md",
+              "tags": [
+                "Zandatsu",
+                "Tier I",
+                "Tier II",
+                "Tier III",
+                "Tier IV"
+              ],
+              "classification": "CORE COMBAT DIRECTIVE"
+            }
+          ]
+        },
+        {
+          "id": "combat-actions",
+          "name": "COMBAT ACTIONS",
+          "description": "Critical hits, opportunity attacks and flanking",
+          "articles": [
+            {
+              "id": "combat-actions",
+              "title": "COMBAT ACTIONS",
+              "file": "content/core-rules/combat-actions.md",
+              "tags": [
+                "Critical Hit",
+                "Opportunity Attack",
+                "Flanking"
+              ],
+              "classification": "COMBAT PROCEDURE"
+            }
+          ]
+        },
+        {
+          "id": "stealth-kill",
+          "name": "STEALTH KILL",
+          "description": "Assassination methods and execution rules",
+          "articles": [
+            {
+              "id": "stealth-kill",
+              "title": "STEALTH KILL",
+              "file": "content/core-rules/stealth-kill.md",
+              "tags": [
+                "Assassination",
+                "Execution",
+                "Stealth"
+              ],
+              "classification": "ASSASSINATION PROTOCOL"
+            }
+          ]
+        },
+        {
+          "id": "class-features",
+          "name": "CLASS FEATURES",
+          "description": "Class-specific combat features",
+          "articles": [
+            {
+              "id": "class-features",
+              "title": "CLASS FEATURES",
+              "file": "content/core-rules/class-features.md",
+              "tags": [
+                "Sneak Attack",
+                "Steady Aim",
+                "Rogue"
+              ],
+              "classification": "CLASS MECHANICS"
+            }
+          ]
+        },
+        {
+          "id": "special-conditions",
+          "name": "SPECIAL CONDITIONS",
+          "description": "Surprise and special combat states",
+          "articles": [
+            {
+              "id": "special-conditions",
+              "title": "SPECIAL CONDITIONS",
+              "file": "content/core-rules/special-conditions.md",
+              "tags": [
+                "Surprise",
+                "D&D 2024"
+              ],
+              "classification": "COMBAT CONDITIONS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cybernetics",
+      "name": "Cybernetics",
+      "description": "Neural systems and cybernetic integration",
+      "articles": [
+        {
+          "id": "neural-architecture",
+          "title": "Neural Architecture",
+          "file": "content/cybernetics/neural-architecture.md",
+          "tags": [
+            "Primary Brain",
+            "Secondary Brain",
+            "Architecture"
+          ],
+          "classification": "TECHNICAL RECORD"
+        },
+        {
+          "id": "cyberpsychosis",
+          "title": "Cyberpsychosis",
+          "file": "content/cybernetics/cyberpsychosis.md",
+          "tags": [
+            "Medical",
+            "Neural Conflict"
+          ],
+          "classification": "MEDICAL FILE"
+        },
+        {
+          "id": "neural-modification",
+          "title": "Neural Modification",
+          "file": "content/cybernetics/neural-modification.md",
+          "tags": [
+            "Neural Modifier",
+            "Neural Override",
+            "Neural Imprint"
+          ],
+          "classification": "RESTRICTED PROTOCOL"
+        }
+      ]
+    },
+    {
+      "id": "organizations",
+      "name": "Organizations",
+      "description": "Corporate and institutional records",
+      "articles": []
+    },
+    {
+      "id": "history",
+      "name": "Historical Records",
+      "description": "Incidents and campaign history",
+      "articles": [
+        {
+          "id": "project-bach-sa",
+          "title": "Project Bạch Sa",
+          "file": "content/history/project-bach-sa.md",
+          "tags": [
+            "Vietnam",
+            "VinGear01",
+            "Incident"
+          ],
+          "classification": "HISTORICAL RECORD"
+        }
+      ]
+    }
+  ]
+}
