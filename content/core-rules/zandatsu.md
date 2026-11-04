@@ -15,7 +15,7 @@ Có thể sử dụng Zandatsu lên mục tiêu thỏa mãn ít nhất một đi
 
 Zandatsu là một đòn tấn công độc lập, không được hưởng các hiệu ứng tăng cường từ nguồn bên ngoài.
 
-- Không cộng Bonus Damage từ bất kỳ nguồn nào ngoài bản thân đòn Zandatsu.
+- Không cộng Bonus Damage từ bất kỳ nguồn nào ngoài bản thân người kích hoạt.
 - Không nhận các hiệu ứng tăng hoặc giảm Attack Roll từ nguồn bên ngoài.
 - Attack Roll luôn được thực hiện bình thường, không có Advantage hoặc Disadvantage.
 - Các hiệu ứng như Sneak Attack, Hunter's Mark và những nguồn sát thương bổ sung tương tự không được áp dụng.
@@ -26,7 +26,7 @@ Các Tier cao hơn kế thừa toàn bộ hiệu ứng của Tier thấp hơn.
 
 **TIER I — ZANDATSU**
 
-- Thực hiện một đòn Zandatsu duy nhất.
+- Thực hiện một lần attack roll.
 - Sát thương: **(Max Weapon Damage + Character Level) × 2.**
 
 **TIER II — EXCISION ZANDATSU**
