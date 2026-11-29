@@ -10,6 +10,7 @@ Có thể sử dụng Zandatsu lên mục tiêu thỏa mãn ít nhất một đi
 
 - **Hard CC:** Mục tiêu không thể thực hiện Action và Movement.
 - **Low HP:** Mục tiêu còn không quá 25% Max HP.
+- **Other:** các trường hợp được DM thông báo
 
 #### 1.2. ATTACK RESTRICTIONS
 
@@ -31,7 +32,8 @@ Các Tier cao hơn kế thừa toàn bộ hiệu ứng của Tier thấp hơn.
 
 **TIER II — EXCISION ZANDATSU**
 
-- Kế thừa Tier I.
+(Tier hiện tại của tất cả nhân vật người chơi)
+- Thực hiện một lần attack roll.
 - Sát thương: **(Max Weapon Damage + Character Level) × 2.**
 - Đòn Zandatsu bỏ qua toàn bộ Damage Resistance và các hiệu ứng giảm hoặc trừ sát thương.
 

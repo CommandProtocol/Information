@@ -13,7 +13,7 @@ Công thức:
 `Max Dice + Modifier + Rolled Dice`
 
 - Chỉ Weapon Damage Dice được áp dụng quy tắc này.
-- Các nguồn sát thương bổ sung từ Spell hoặc Class Feature (ví dụ: Hunter's Mark, Sneak Attack) chỉ roll damage dice bình thường, không Maximize.
+- Các nguồn sát thương bổ sung từ Spell hoặc Class Feature (ví dụ: Hunter's Mark, Sneak Attack) chỉ roll damage dice bình thường, không Maximize. Trừ khi bản thân chúng có rule đặc biệt, như additonal dmg thành dmg vũ khí
 
 ## OPPORTUNITY ATTACK (OA)
 

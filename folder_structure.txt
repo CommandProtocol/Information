@@ -1,0 +1,47 @@
+Folder PATH listing for volume tai
+Volume serial number is 2A8B-A910
+F:.
+|   build-index.js
+|   caythumuc.bat
+|   folder_structure.txt
+|   index.html
+|   README.md
+|   server.js
+|   style.css
+|   
++---.vscode
+|       tasks.json
+|       
++---content
+|   |   README.txt
+|   |   
+|   +---core-rules
+|   |       boss.md
+|   |       class-features.md
+|   |       combat-actions.md
+|   |       special-conditions.md
+|   |       stealth-kill.md
+|   |       zandatsu.md
+|   |       
+|   +---cybernetics
+|   |   |   cyberpsychosis.md
+|   |   |   neural-architecture.md
+|   |   |   neural-modification.md
+|   |   |   Unmanned Gears & Metal Gears.md
+|   |   |   weapon_technology_classification.md
+|   |   |   
+|   |   \---Images
+|   |       \---Unmanned Gears & Metal Gears
+|   \---history
+|           project-bach-sa.md
+|           
++---css
+|       lore.css
+|       subrecords.css
+|       
++---data
+|       lore-index.json
+|       
+\---js
+        app.js
+        

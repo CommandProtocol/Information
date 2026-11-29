@@ -1,0 +1,31 @@
+/* Dán vào cuối style.css (hoặc css/lore.css). Chỉnh màu cho hợp theme của bạn. */
+
+/* --- Sidebar: cây bài con --- */
+.tree-article { display: flex; align-items: center; gap: 6px; width: 100%; text-align: left; }
+.tree-title { flex: 1; min-width: 0; }
+.tree-caret { flex: none; width: 1em; text-align: center; opacity: .7; cursor: pointer; user-select: none; }
+.tree-caret:hover { opacity: 1; }
+.tree-count {
+  flex: none; font-size: .68rem; line-height: 1; padding: 3px 6px;
+  border: 1px solid currentColor; border-radius: 999px; opacity: .55;
+}
+.tree-children {
+  margin: 2px 0 4px 14px; padding-left: 8px;
+  border-left: 1px solid rgba(255, 255, 255, .14);
+}
+
+/* --- Cuối bài viết: thẻ bài con --- */
+.sub-records { margin-top: 48px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, .14); }
+.sub-records-title {
+  margin: 0 0 12px; font-family: "JetBrains Mono", monospace;
+  font-size: .75rem; letter-spacing: .18em; opacity: .7;
+}
+.sub-record-list { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.sub-record {
+  text-align: left; padding: 12px 14px; font: inherit; color: inherit; cursor: pointer;
+  background: rgba(255, 255, 255, .03); border: 1px solid rgba(255, 255, 255, .14);
+  transition: border-color .15s, background .15s;
+}
+.sub-record:hover { border-color: currentColor; background: rgba(255, 255, 255, .06); }
+.sub-record strong { display: block; margin-bottom: 4px; }
+.sub-record span { font-size: .72rem; letter-spacing: .08em; opacity: .65; }
