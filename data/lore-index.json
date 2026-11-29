@@ -4,97 +4,90 @@
       "id": "core-rules",
       "name": "Core Rules",
       "description": "Campaign rules, combat actions, class features and special conditions",
-      "subcategories": [
+      "articles": [
         {
           "id": "zandatsu",
-          "name": "ZANDATSU",
-          "description": "Execution technique and tier progression",
-          "articles": [
-            {
-              "id": "zandatsu",
-              "title": "ZANDATSU",
-              "file": "content/core-rules/zandatsu.md",
-              "tags": [
-                "Zandatsu",
-                "Tier I",
-                "Tier II",
-                "Tier III",
-                "Tier IV"
-              ],
-              "classification": "CORE COMBAT DIRECTIVE"
-            }
-          ]
+          "title": "ZANDATSU",
+          "file": "content/core-rules/zandatsu.md",
+          "tags": [
+            "Zandatsu",
+            "Tier I",
+            "Tier II",
+            "Tier III",
+            "Tier IV"
+          ],
+          "classification": "CORE COMBAT DIRECTIVE"
         },
         {
           "id": "combat-actions",
-          "name": "COMBAT ACTIONS",
-          "description": "Critical hits, opportunity attacks and flanking",
-          "articles": [
-            {
-              "id": "combat-actions",
-              "title": "COMBAT ACTIONS",
-              "file": "content/core-rules/combat-actions.md",
-              "tags": [
-                "Critical Hit",
-                "Opportunity Attack",
-                "Flanking"
-              ],
-              "classification": "COMBAT PROCEDURE"
-            }
-          ]
+          "title": "COMBAT ACTIONS",
+          "file": "content/core-rules/combat-actions.md",
+          "tags": [
+            "Critical Hit",
+            "Opportunity Attack",
+            "Flanking"
+          ],
+          "classification": "COMBAT PROCEDURE"
         },
         {
           "id": "stealth-kill",
-          "name": "STEALTH KILL",
-          "description": "Assassination methods and execution rules",
-          "articles": [
-            {
-              "id": "stealth-kill",
-              "title": "STEALTH KILL",
-              "file": "content/core-rules/stealth-kill.md",
-              "tags": [
-                "Assassination",
-                "Execution",
-                "Stealth"
-              ],
-              "classification": "ASSASSINATION PROTOCOL"
-            }
-          ]
+          "title": "STEALTH KILL",
+          "file": "content/core-rules/stealth-kill.md",
+          "tags": [
+            "Assassination",
+            "Execution",
+            "Stealth"
+          ],
+          "classification": "ASSASSINATION PROTOCOL"
         },
         {
           "id": "class-features",
-          "name": "CLASS FEATURES",
-          "description": "Class-specific combat features",
-          "articles": [
-            {
-              "id": "class-features",
-              "title": "CLASS FEATURES",
-              "file": "content/core-rules/class-features.md",
-              "tags": [
-                "Sneak Attack",
-                "Steady Aim",
-                "Rogue"
-              ],
-              "classification": "CLASS MECHANICS"
-            }
-          ]
+          "title": "CLASS FEATURES",
+          "file": "content/core-rules/class-features.md",
+          "tags": [
+            "Sneak Attack",
+            "Steady Aim",
+            "Rogue"
+          ],
+          "classification": "CLASS MECHANICS"
         },
         {
           "id": "special-conditions",
-          "name": "SPECIAL CONDITIONS",
-          "description": "Surprise and special combat states",
-          "articles": [
-            {
-              "id": "special-conditions",
-              "title": "SPECIAL CONDITIONS",
-              "file": "content/core-rules/special-conditions.md",
-              "tags": [
-                "Surprise",
-                "D&D 2024"
-              ],
-              "classification": "COMBAT CONDITIONS"
-            }
-          ]
+          "title": "SPECIAL CONDITIONS",
+          "file": "content/core-rules/special-conditions.md",
+          "tags": [
+            "Surprise",
+            "D&D 2024"
+          ],
+          "classification": "COMBAT CONDITIONS"
+        },
+        {
+          "id": "boss",
+          "title": "BOSS DETECTION RULES",
+          "file": "content/core-rules/boss.md",
+          "tags": [],
+          "classification": "DATABASE RECORD"
+        },
+        {
+          "id": "magic-n-spell-rules",
+          "title": "MAGIC & TELEPORTATION RULES",
+          "file": "content/core-rules/magic_n_spell Rules.md",
+          "tags": [],
+          "classification": "DATABASE RECORD"
+        },
+        {
+          "id": "equipment",
+          "title": "RIG // REGULATED INTEGRATED GEAR",
+          "file": "content/core-rules/equipment.md",
+          "tags": [],
+          "classification": "DATABASE RECORD"
+        },
+        {
+          "id": "special-senses-rules",
+          "title": "SPECIAL SENSES RULES",
+          "file": "content/core-rules/Special_Senses_Rules.md",
+          "tags": [],
+          "classification": "DATABASE RECORD"
         }
       ]
     },
@@ -134,6 +127,29 @@
             "Neural Imprint"
           ],
           "classification": "RESTRICTED PROTOCOL"
+        },
+        {
+          "id": "unmanned-gears-metal-gears",
+          "title": "Unmanned Gears & Metal Gears",
+          "file": "content/cybernetics/Unmanned Gears & Metal Gears.md",
+          "tags": [],
+          "classification": "DATABASE RECORD",
+          "children": [
+            {
+              "id": "unmanned-gears-metal-gears-unmanned-gear-database",
+              "title": "Unmanned Gear Database",
+              "file": "content/cybernetics/Unmanned Gears & Metal Gears/Unmanned Gear Database.md",
+              "tags": [],
+              "classification": "DATABASE RECORD"
+            }
+          ]
+        },
+        {
+          "id": "weapon-technology-classification",
+          "title": "Weapon Technologies",
+          "file": "content/cybernetics/weapon_technology_classification.md",
+          "tags": [],
+          "classification": "DATABASE RECORD"
         }
       ]
     },
@@ -150,7 +166,7 @@
       "articles": [
         {
           "id": "project-bach-sa",
-          "title": "Project Bạch Sa",
+          "title": "DỰ ÁN BẠCH SA",
           "file": "content/history/project-bach-sa.md",
           "tags": [
             "Vietnam",
@@ -158,6 +174,13 @@
             "Incident"
           ],
           "classification": "HISTORICAL RECORD"
+        },
+        {
+          "id": "the-last-boardcast",
+          "title": "THE LAST BROADCAST",
+          "file": "content/history/the-last-boardcast.md",
+          "tags": [],
+          "classification": "DATABASE RECORD"
         }
       ]
     }
